@@ -1,0 +1,6 @@
+{"$$indexCreated":{"fieldName":"id","unique":true,"sparse":false}}
+{"$$indexCreated":{"fieldName":"patient_id","unique":false,"sparse":false}}
+{"$$indexCreated":{"fieldName":"date","unique":false,"sparse":false}}
+{"$$indexCreated":{"fieldName":"id","unique":true}}
+{"$$indexCreated":{"fieldName":"patient_id"}}
+{"$$indexCreated":{"fieldName":"date"}}

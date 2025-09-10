@@ -1,0 +1,2 @@
+{"$$indexCreated":{"fieldName":"user_id","unique":true,"sparse":false}}
+{"user_id":"6fa3a2bc-f122-438b-a59f-7a8302adf62e","dosha_primary":null,"dosha_secondary":null,"medical_history":[],"allergies":[],"emergency_contact":null,"wellness_score":{"overall":50,"stress":50,"sleep":50,"energy":50},"_id":"PxaGtvxrPcwr4KdB"}
